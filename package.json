@@ -1,0 +1,9 @@
+{
+  "name": "dsa-quest",
+  "version": "1.0.0",
+  "description": "DSA Quest — Gamified Data Structures & Algorithms Learning Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
